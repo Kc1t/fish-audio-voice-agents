@@ -1,5 +1,11 @@
 # Fish Audio Voice Agents
 
+[![Dei Voz pros Meus Agentes de IA e Agora Eles Me Chamam (Fish Audio)](https://i.ytimg.com/vi/rPsZfcFsws4/hqdefault.jpg)](https://www.youtube.com/watch?v=rPsZfcFsws4)
+
+**Vídeo:** [Dei Voz pros Meus Agentes de IA e Agora Eles Me Chamam (Fish Audio)](https://www.youtube.com/watch?v=rPsZfcFsws4)
+
+por Kauã Miguel · [kc1t.com](https://kc1t.com) · [YouTube @kc_1t](https://www.youtube.com/@kc_1t)
+
 Agentes de terminal com voz, usando a API da Fish Audio.
 
 Tudo o que aparece no vídeo **"Dei voz pros meus agentes"** do canal [Kauã Miguel - Dev](https://www.youtube.com/@kc_1t), organizado na ordem do vídeo pra você montar o seu. No fim, o Claude Code, o Codex ou qualquer agente de terminal te chama em voz alta quando termina, quando quebra e quando precisa de você.
